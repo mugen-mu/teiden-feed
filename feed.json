@@ -2,6 +2,22 @@
   "schema": 1,
   "releases": [
     {
+      "version": "0.7.2.0",
+      "file": "Teiden-0.7.2.exe",
+      "sha256": "5940e01ccca632ab14db4e56c105d7523567c0ec3750cea87c6ab873185f2382",
+      "size": 3265714,
+      "date": "2026-12-07",
+      "notes": "0.7.2: config.json is reloaded live and Auto survives restart, Settings gets thresholds/API/percent fields, process monitor and Revit-idle notice (read-only), Setup unpacks into a protected folder and checks the hash"
+    },
+    {
+      "version": "0.7.1.0",
+      "file": "Teiden-0.7.1.exe",
+      "sha256": "70c1cc3318291797e31723292e25ed0b85d28e1b20215072a7e8917f605fe867",
+      "size": 3204274,
+      "date": "2026-12-07",
+      "notes": "0.7.1: install in Program Files with locked-down rights, local API and power page, sensor-silent warning, no battery percent by default, review fixes"
+    },
+    {
       "version": "0.7.0.0",
       "file": "Teiden-0.7.0.exe",
       "sha256": "95d4ceec8339288b3a4072c024acf7c6c5d201da2df66e9cd2c952a331483915",
@@ -11,9 +27,9 @@
     }
   ],
   "setup": {
-    "version": "0.7.0.0",
+    "version": "0.7.2.0",
     "file": "Teiden-Setup.exe",
-    "sha256": "894fba3228fb1b445f2661e0fc6cad8226fd338c591e1ca51cd86f821dc7254b",
-    "size": 2970624
+    "sha256": "c3f2f8f49d9461ec7c208629b6de3f17f6d4798ac039cfac814702506224cfc4",
+    "size": 3305472
   }
 }
