@@ -2,6 +2,22 @@
   "schema": 1,
   "releases": [
     {
+      "version": "0.7.5.0",
+      "file": "Teiden-0.7.5.exe",
+      "sha256": "663412c5a843a52ba2b03bd9435746b20d562a22a940f4fca0ad85a359db68cb",
+      "size": 3310770,
+      "date": "2026-12-10",
+      "notes": "0.7.5: screen shortcuts go in order - Screen 1 is Ctrl+Alt+5, Screen 2 is Ctrl+Alt+6"
+    },
+    {
+      "version": "0.7.4.0",
+      "file": "Teiden-0.7.4.exe",
+      "sha256": "2eed546d1a03001a434505ca6c66d96383da12bdfe368bbaf848d07039312c5d",
+      "size": 3306674,
+      "date": "2026-12-10",
+      "notes": "0.7.4: updates now install at any time, even during an outage; Screen 2 stays on until you turn it off"
+    },
+    {
       "version": "0.7.3.0",
       "file": "Teiden-0.7.3.exe",
       "sha256": "99b48d2af21cc922a9c42ebce0621724689fc14a376cf2ec1eee39353c98c757",
@@ -35,9 +51,9 @@
     }
   ],
   "setup": {
-    "version": "0.7.3.0",
+    "version": "0.7.5.0",
     "file": "Teiden-Setup.exe",
-    "sha256": "c1ff8d67f57967f70a5922072c211294fb1ba1582f92e2276d596526d3bcf268",
+    "sha256": "bbfbed95a7896451d82e4f96b6ab96dd24a2f4000a9d018507afbe6f35d8fb99",
     "size": 3350528
   }
 }
