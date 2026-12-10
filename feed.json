@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "0.7.3.0",
+      "file": "Teiden-0.7.3.exe",
+      "sha256": "99b48d2af21cc922a9c42ebce0621724689fc14a376cf2ec1eee39353c98c757",
+      "size": 3310770,
+      "date": "2026-12-10",
+      "notes": "0.7.3: simpler Settings with Show Advanced Options, sensor and power scheme wizards, Screen 2 stays on until you turn it off"
+    },
+    {
       "version": "0.7.2.0",
       "file": "Teiden-0.7.2.exe",
       "sha256": "5940e01ccca632ab14db4e56c105d7523567c0ec3750cea87c6ab873185f2382",
@@ -27,9 +35,9 @@
     }
   ],
   "setup": {
-    "version": "0.7.2.0",
+    "version": "0.7.3.0",
     "file": "Teiden-Setup.exe",
-    "sha256": "c3f2f8f49d9461ec7c208629b6de3f17f6d4798ac039cfac814702506224cfc4",
-    "size": 3305472
+    "sha256": "c1ff8d67f57967f70a5922072c211294fb1ba1582f92e2276d596526d3bcf268",
+    "size": 3350528
   }
 }
