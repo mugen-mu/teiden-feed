@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "0.7.6.0",
+      "file": "Teiden-0.7.6.exe",
+      "sha256": "b1e1e7be130ef19f07f2a80242b3dc015480901678a6d78bc9e9e7384fe2369c",
+      "size": 3314866,
+      "date": "2026-12-16",
+      "notes": "0.7.6: Keep Screens On - Ctrl+Alt+7 stops the screens from going dark, in any mode"
+    },
+    {
       "version": "0.7.5.0",
       "file": "Teiden-0.7.5.exe",
       "sha256": "663412c5a843a52ba2b03bd9435746b20d562a22a940f4fca0ad85a359db68cb",
@@ -51,9 +59,9 @@
     }
   ],
   "setup": {
-    "version": "0.7.5.0",
+    "version": "0.7.6.0",
     "file": "Teiden-Setup.exe",
-    "sha256": "bbfbed95a7896451d82e4f96b6ab96dd24a2f4000a9d018507afbe6f35d8fb99",
-    "size": 3350528
+    "sha256": "c9463900a9e80a116428b532bd1355c371e3ed3cc8f136ac90bed8d95db1018d",
+    "size": 3354624
   }
 }
