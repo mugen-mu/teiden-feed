@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "0.7.7.0",
+      "file": "Teiden-0.7.7.exe",
+      "sha256": "e38c9ce0bc07c7854a012604db6bef764937d73d94e22e9757de0c985ce46a5c",
+      "size": 3314866,
+      "date": "2026-12-17",
+      "notes": "0.7.7: Keep Screens On is now a separate item in the main menu, under Screen 2"
+    },
+    {
       "version": "0.7.6.0",
       "file": "Teiden-0.7.6.exe",
       "sha256": "b1e1e7be130ef19f07f2a80242b3dc015480901678a6d78bc9e9e7384fe2369c",
@@ -59,9 +67,9 @@
     }
   ],
   "setup": {
-    "version": "0.7.6.0",
+    "version": "0.7.7.0",
     "file": "Teiden-Setup.exe",
-    "sha256": "c9463900a9e80a116428b532bd1355c371e3ed3cc8f136ac90bed8d95db1018d",
+    "sha256": "0a311668db85b2eedd1e9b064156e57ab20e4b530d20ac0c5997ed3df68aab3a",
     "size": 3354624
   }
 }
