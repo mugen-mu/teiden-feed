@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "0.7.9.0",
+      "file": "Teiden-0.7.9.exe",
+      "sha256": "8a8ef4ebd7b35316bb42065a3c33348908ca180ebd5c67f7f89de5e6e16be60b",
+      "size": 3318962,
+      "date": "2026-12-24",
+      "notes": "0.7.9: Picking Station, Eco or Survival by hand keeps the screens you turned on"
+    },
+    {
       "version": "0.7.8.0",
       "file": "Teiden-0.7.8.exe",
       "sha256": "b2c5ef64db0298ad287e10f7beb0f999096873a0a95bb4ff757b4ae03e83ce2c",
@@ -75,9 +83,9 @@
     }
   ],
   "setup": {
-    "version": "0.7.8.0",
+    "version": "0.7.9.0",
     "file": "Teiden-Setup.exe",
-    "sha256": "4d1e7706aae8289676d87a0452ed2178eb55e53c47cec9983f795bb458c8b4f1",
+    "sha256": "29d24278b59720ba4edc8d05b02b2301da8a72d29bf897fdbe711718753654fc",
     "size": 3358720
   }
 }
